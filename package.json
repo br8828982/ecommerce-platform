@@ -1,0 +1,15 @@
+{
+  "description": "Production multi-vendor e-commerce platform (Stage A): Node 24 + SQLite, zero runtime dependencies.",
+  "engines": {
+    "node": ">=24"
+  },
+  "name": "ecommerce-platform",
+  "private": true,
+  "scripts": {
+    "create-admin": "node scripts/create-admin.js",
+    "start": "node server.js",
+    "test": "node --test test/*.test.mjs"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
